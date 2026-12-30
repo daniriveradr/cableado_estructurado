@@ -1,0 +1,40 @@
+:root{--azul:#14284b;--oro:#f4b21a;--claro:#f5f7fb}
+*{box-sizing:border-box}
+body{margin:0;font:clamp(15px,1.15vw,20px)/1.5 "Segoe UI",system-ui,sans-serif;color:var(--claro);background:radial-gradient(120% 90% at 70% 10%,#35517f,#14284b 55%,#0a1327) fixed}
+#c{position:fixed;inset:0;width:100%;height:100%;z-index:1}
+#fondo{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+#fondo b{position:absolute;right:-2vw;top:0;font-size:38vh;line-height:1;color:#ffffff0b;white-space:nowrap}
+#m{position:relative;z-index:2;pointer-events:none}
+section{min-height:100vh;display:flex;align-items:center;padding:5vh 4vw 12vh}
+.t{pointer-events:auto;width:min(34vw,560px);background:#0c1833d9;border:1px solid #ffffff1f;border-left:4px solid var(--oro);border-radius:14px;padding:1.4em 1.6em;backdrop-filter:blur(8px);will-change:transform,opacity}
+.k{color:var(--oro);text-transform:uppercase;letter-spacing:.14em;font-size:.72em;font-weight:700}
+h2{margin:.15em 0 .5em;font-size:2em;line-height:1.1;text-wrap:balance}
+section:first-child h2{font-size:3em}
+p{margin:.4em 0}ul{margin:.8em 0 0;padding:0;list-style:none}li{padding:.28em 0 .28em 1.3em;position:relative}
+li:before{content:"";position:absolute;left:0;top:.8em;width:.55em;height:.55em;background:var(--oro);border-radius:2px}
+.cifras{display:flex;flex-wrap:wrap;gap:1.2em;margin-top:1em}.cifras b{display:block;font-size:2.3em;color:var(--oro);line-height:1;font-variant-numeric:tabular-nums}.cifras span{font-size:.8em;opacity:.8}
+.nota,.ayuda,.equipo{font-size:.8em;opacity:.75;margin-top:1em}
+.med{margin-top:1em}.med div{height:14px;background:#ffffff22;border-radius:9px;overflow:hidden}.med i{display:block;height:100%;background:var(--oro);width:0;transition:width 1.6s}
+button,select{font:inherit;cursor:pointer;background:#14284b;color:#fff;border:1px solid #ffffff44;border-radius:8px;padding:.3em .8em}
+button:hover{border-color:var(--oro)}
+.cta{background:var(--oro);color:var(--azul);font-weight:700;margin-top:1em}
+.filtros{display:flex;gap:.4em;margin:.6em 0}
+.lista{max-height:32vh;overflow:auto;font-size:.8em;border:1px solid #ffffff22;border-radius:8px}
+.lista button{display:flex;gap:.8em;width:100%;border:0;border-radius:0;background:none;text-align:left}
+.lista button.sel{background:var(--oro);color:var(--azul)}.lista b{min-width:8.5em}
+#ficha{font-size:.8em;margin-top:.6em;min-height:3em}
+#barra{position:fixed;z-index:3;right:16px;bottom:14px;display:flex;gap:.4em;align-items:center;font-size:.85em}
+#puntos{position:fixed;z-index:3;right:10px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:8px}
+#puntos button{width:10px;height:10px;padding:0;border-radius:50%;background:#ffffff55;border:0}#puntos button.on{background:var(--oro);transform:scale(1.4)}
+#capas{position:fixed;z-index:3;left:14px;top:14px;background:#0c1833ee;border-radius:12px;padding:12px 16px;font-size:.85em;max-height:80vh;overflow:auto}
+#capas label{display:block}
+#carga{position:fixed;z-index:4;left:50%;bottom:45%;transform:translateX(-50%);background:var(--azul);padding:.6em 1.2em;border-radius:9px}
+body.libre #m,body.libre #puntos,body.libre #fondo{display:none}body.libre{overflow:hidden}
+@media(max-width:800px){section{align-items:flex-end;padding:45vh 14px 70px}.t{width:100%}#puntos{display:none}}
+@media(prefers-reduced-motion:reduce){.med i{transition:none}}
+.equipo-lista{margin-top:1em;border-top:1px solid #ffffff22}.equipo-lista div{display:flex;justify-content:space-between;gap:1em;padding:.35em 0;border-bottom:1px solid #ffffff22}.equipo-lista small{opacity:.7;white-space:nowrap}
+.barras{margin-top:1em}.barras div{display:grid;grid-template-columns:4em 1fr;gap:0 .6em;margin-bottom:.7em}.barras span{font-size:.85em}.barras i{grid-column:2;height:12px;border-radius:8px;background:#f4b21a}
+.vlans{margin-top:.8em;font-size:.85em}.vlans div{display:flex;align-items:center;gap:.6em;padding:.15em 0}.vlans i{width:14px;height:14px;border-radius:50%}.vlans small{margin-left:auto;opacity:.8}
+.chips{display:flex;flex-wrap:wrap;gap:.4em;margin-top:.8em}.chips button.sel{background:#f4b21a;color:#14284b;font-weight:700}
+@media(max-height:820px) and (min-width:801px){.t{font-size:.9em}section{padding-top:3vh;padding-bottom:9vh}}
+@media(max-width:800px){.equipo-lista,.vlans,.barras{font-size:.78em}}
